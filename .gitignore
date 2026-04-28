@@ -1,0 +1,4 @@
+.kaggle/*
+.vscode/*
+data/*
+.kaggle_token
